@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>郑州 → 徐州｜同学周末小册子</title>
+  <style>
+    :root { --ink:#27322d; --muted:#68736d; --paper:#fffdf7; --cream:#f6f0e2; --orange:#d9673b; --red:#b34a3a; --green:#5e7b67; --line:#ddd4c2; }
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:#e8e0d2;color:var(--ink);font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;line-height:1.6}
+    .book{max-width:960px;margin:28px auto;background:var(--paper);box-shadow:0 12px 38px #5c514029;border-radius:20px;overflow:hidden}
+    header{position:relative;min-height:440px;padding:54px clamp(28px,7vw,72px);overflow:hidden;background:linear-gradient(90deg,rgba(23,35,30,.92) 0%,rgba(31,48,39,.70) 48%,rgba(31,48,39,.16) 100%),url('https://img1.qunarzz.com/p/tts8/1801/2f/95ae0b368a50b02.jpg_r_720x480x95_5d26be7d.jpg') center/cover}
+    header:before,header:after{content:"";position:absolute;border-radius:50%;opacity:.2}header:before{width:330px;height:330px;right:-82px;top:-130px;background:#e7a452}header:after{width:170px;height:170px;left:-72px;bottom:-75px;background:#8aa080}
+    .stamp{position:relative;z-index:1;display:inline-block;padding:4px 13px;border:2px solid #f2c36c;color:#f2c36c;font-size:13px;letter-spacing:2px;transform:rotate(-3deg)}
+    h1{position:relative;z-index:1;margin:23px 0 10px;color:#fffdf7;font-size:clamp(39px,8vw,72px);line-height:1.1;letter-spacing:-3px}.route{color:#f3c16d}
+    .lead{position:relative;z-index:1;max-width:500px;color:#f3eee2;font-size:18px}.meta{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:9px;margin-top:27px}.tag{padding:6px 12px;border-radius:20px;background:#fff9ecdf;border:1px solid #dfcda9;font-size:14px}.hero-focus{position:relative;z-index:1;display:flex;gap:0;max-width:600px;margin-top:27px;border:1px solid #ffffff66;border-radius:12px;overflow:hidden;background:#fffdf7e8}.focus-item{flex:1;padding:12px 15px;border-right:1px solid #dfd2bd}.focus-item:last-child{border:0}.focus-item b{display:block;color:var(--red);font-size:19px;line-height:1.2}.focus-item span{font-size:12px;color:var(--muted)}
+    nav{display:flex;gap:18px;overflow:auto;padding:13px clamp(28px,7vw,72px);border-bottom:1px solid var(--line);background:#fffcf5}nav a{white-space:nowrap;color:var(--muted);text-decoration:none;font-size:14px}
+    main{padding:28px clamp(28px,7vw,72px) 58px}section{padding-top:43px}section+section{margin-top:18px;border-top:1px dashed var(--line)}h2{display:flex;align-items:center;gap:10px;margin:0 0 15px;font-size:26px;letter-spacing:-1px}h2:before{content:"";display:block;width:8px;height:27px;border-radius:8px;background:var(--orange)}.sub{color:var(--muted);margin-top:-9px}
+    .notice{padding:13px 16px;border-left:4px solid var(--orange);background:#fff5df;font-size:14px}.timeline{position:relative;margin-top:23px;padding-left:28px}.timeline:before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:#d7c9b0}.event{position:relative;padding:0 0 24px 17px}.event:before{content:"";position:absolute;left:-26px;top:7px;width:11px;height:11px;border:3px solid var(--orange);background:var(--paper);border-radius:50%}.time{font-family:ui-monospace,monospace;color:var(--orange);font-weight:bold;font-size:14px}.event h3{margin:2px 0;font-size:18px}.event p{margin:0;color:var(--muted);font-size:14px}.day{display:inline-block;margin:9px 0 3px -28px;padding:4px 11px;background:var(--ink);color:#fff8e9;border-radius:4px;font-size:13px;font-weight:bold;letter-spacing:1px}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{padding:20px;border:1px solid var(--line);border-radius:13px;background:#fffefa;box-shadow:0 3px 0 #e9dfcd}.card h3{margin:0 0 6px;font-size:19px}.card p{margin:0;color:var(--muted);font-size:14px}.pill{display:inline-block;margin:8px 5px 0 0;padding:3px 9px;background:#edf2e8;color:#496150;border-radius:99px;font-size:12px}.price{margin-top:12px;color:var(--orange);font-weight:bold;font-size:14px}.status{display:inline-block;margin-left:7px;padding:2px 7px;border-radius:4px;background:#f8e1aa;color:#795620;font-size:11px;vertical-align:middle}.spotlight{grid-column:span 2;display:grid;grid-template-columns:100px 1fr;gap:18px;align-items:center;background:#27322d;color:#fffaf0;border-color:#27322d;box-shadow:none}.spotlight .big-number{font-family:Georgia,serif;color:#f2bd66;font-size:64px;line-height:1;text-align:center}.spotlight h3{font-size:23px}.spotlight p{color:#e6ded0}
+    .budget{display:grid;grid-template-columns:1.2fr .8fr;border:1px solid var(--line);border-radius:13px;overflow:hidden}.budget div{padding:17px;border-bottom:1px solid var(--line)}.budget div:nth-last-child(-n+2){border-bottom:0}.budget .amount{text-align:right;font-weight:bold;color:var(--orange)}
+    .info{display:grid;grid-template-columns:1fr 1fr;gap:16px}.info .card{background:var(--cream)}ul{padding-left:19px;margin:9px 0;font-size:14px}li+li{margin-top:5px}footer{padding:20px clamp(28px,7vw,72px);background:#27322d;color:#e9e5d9;font-size:13px}footer a{color:#f3c16d}
+    @media(max-width:620px){.book{margin:0;border-radius:0}.grid,.info,.budget{grid-template-columns:1fr}.spotlight{grid-column:auto;grid-template-columns:70px 1fr;gap:10px}.spotlight .big-number{font-size:50px}.budget div:nth-last-child(2){border-bottom:1px solid var(--line)}header{min-height:420px}.hero-focus{margin-top:20px}.focus-item{padding:10px}.focus-item b{font-size:16px}main{padding-bottom:35px}}
+  </style>
+</head>
+<body>
+  <article class="book">
+    <header>
+      <span class="stamp">WEEKEND NOTES · 4 FRIENDS</span>
+      <h1><span class="route">郑州 → 徐州</span><br>吃一顿再回去</h1>
+      <p class="lead">四个大学同学的两天一夜：慢慢到、认真吃、晚上一起散步。把周末留给热气腾腾的徐州味道。</p>
+      <div class="meta"><span class="tag">9 月 · 日期待定</span><span class="tag">周六午后出发</span><span class="tag">周日晚上返程</span><span class="tag">人均 ¥300（不含火车）</span></div>
+      <div class="hero-focus"><div class="focus-item"><b>2 天 1 夜</b><span>不赶路的节奏</span></div><div class="focus-item"><b>3 处散步</b><span>城里、馆里、湖边</span></div><div class="focus-item"><b>4 位同学</b><span>认真吃，也好好聊</span></div></div>
+    </header>
+    <nav><a href="#plan">行程表</a><a href="#play">去哪里逛</a><a href="#food">吃什么</a><a href="#stay">交通与住宿</a><a href="#money">预算</a><a href="#check">出发前确认</a></nav>
+    <main>
+      <section id="plan"><h2>两天一夜，不赶路</h2><p class="sub">具体班次与地点确定后，把本页时间替换即可。</p><div class="timeline">
+        <div class="day">DAY 01 · 到了就开吃</div>
+        <div class="event"><span class="time">周六 · 午后</span><h3>郑州出发，抵达徐州</h3><p>按火车实际到达时间预留进站、出站和前往市中心酒店的缓冲。</p></div>
+        <div class="event"><span class="time">周六 · 傍晚</span><h3>入住后，第一顿正经徐州菜</h3><p>安排地锅鸡与烙馍卷馓子；四人拼桌最合适，吃完在市中心慢慢逛。</p></div>
+        <div class="event"><span class="time">周六 · 晚上</span><h3>回龙窝夜游 + 夜宵</h3><p>吃完步行逛古巷和文创小店；想续摊再去找烧烤、蛙鱼或小吃，别排太满。</p></div>
+        <div class="day">DAY 02 · 看一看，再回家</div>
+        <div class="event"><span class="time">周日 · 上午</span><h3>把子肉早餐 + 徐州博物馆</h3><p>一碗米饭配把子肉后去看两汉文物；博物馆需提前预约，周一闭馆。</p></div>
+        <div class="event"><span class="time">周日 · 中午</span><h3>云龙湖散步 + 最后一餐</h3><p>到云龙湖看湖景、慢慢走一段；午餐选徐州土菜，再回酒店取行李。</p></div>
+        <div class="event"><span class="time">周日 · 晚上</span><h3>火车返郑州</h3><p>建议在发车前 45 分钟抵达车站；伴手礼可选蜜三刀、香包等轻便物品。</p></div>
+      </div></section>
+      <section id="play"><h2>吃饱以后，去看一点徐州</h2><p class="sub">三段轻松的城市散步，和正餐顺路搭配；不追求把景点全部打卡。</p><div class="grid" style="margin-top:16px">
+        <article class="card spotlight"><div class="big-number">3</div><div><h3>徐州的三种打开方式</h3><p>夜晚走进回龙窝的古巷，上午在博物馆看两汉，午后去云龙湖吹风——它们就是这趟旅行的风景主线。</p></div></article>
+        <article class="card"><h3>回龙窝历史文化街区</h3><p>适合周六晚饭后。青砖古巷、灯笼夜景和小店都在这里，紧邻户部山，散步 1–1.5 小时刚好。</p><span class="pill">夜游</span><span class="pill">古巷</span><span class="pill">拍照</span><p class="price">建议：晚餐后步行前往</p></article>
+        <article class="card"><h3>徐州博物馆</h3><p>适合周日早上。看金缕玉衣与两汉文物，是最不费力的“了解徐州”方式。</p><span class="pill">两汉文化</span><span class="pill">室内</span><span class="pill">约 1.5–2 小时</span><p class="price">需提前预约；周一闭馆，出发前确认时段</p></article>
+        <article class="card"><h3>云龙湖</h3><p>适合周日中午前后。离市中心约 3 公里，湖边慢走、吹风、看山，不必专门买项目。</p><span class="pill">免费散步</span><span class="pill">湖景</span><span class="pill">放空</span><p class="price">建议：从博物馆方向打车前往</p></article>
+        <article class="card"><h3>可选加一站 · 户部山／戏马台</h3><p>如果早到或回龙窝还没逛够，再顺路上去看看；不占用云龙湖的时间。</p><span class="pill">楚汉故事</span><span class="pill">老建筑</span><span class="pill">顺路</span><p class="price">以当天开放与体力为准</p></article>
+      </div></section>
+      <section id="food"><h2>这一趟，重点吃这些</h2><p class="notice">以下店铺是候选清单，名称、分店位置、营业时间与排队情况务必在出发前 1–2 天通过地图／电话确认，再锁定最终餐次。</p><div class="grid" style="margin-top:16px">
+        <article class="card"><h3>周六晚餐 · 地锅鸡</h3><p>候选：徐小姐爱地锅（云龙万达附近候选）<span class="status">待确认门店</span></p><span class="pill">地锅鸡</span><span class="pill">锅边饼</span><span class="pill">烙馍卷馓子</span><p class="price">四人建议：1 只鸡 + 2–3 道配菜 · 约 ¥55–80/人</p></article>
+        <article class="card"><h3>周日早餐 · 把子肉</h3><p>候选：周记把子肉（湖北路一带候选）<span class="status">待确认营业</span></p><span class="pill">把子肉</span><span class="pill">丸子</span><span class="pill">虎皮蛋</span><span class="pill">米饭</span><p class="price">人均约 ¥25–40</p></article>
+        <article class="card"><h3>周日午餐 · 徐州土菜</h3><p>候选区域：市中心／云龙湖周边，选评价稳定的本地土菜馆。</p><span class="pill">蒜爆鱼</span><span class="pill">烙馍</span><span class="pill">炒菜</span><p class="price">四人拼菜 · 约 ¥50–70/人</p></article>
+        <article class="card"><h3>加餐与备选</h3><p>不想吃得太撑时，用小吃替换一餐的一部分。</p><span class="pill">羊肉汤</span><span class="pill">肉酱米线</span><span class="pill">蛙鱼</span><span class="pill">烧烤</span><p class="price">人均约 ¥15–35</p></article>
+      </div></section>
+      <section id="stay"><h2>怎么到，住哪里</h2><div class="info"><article class="card"><h3>火车与市内交通</h3><ul><li>选择到徐州站或徐州东站的合适班次，以周六抵达市中心后仍能从容吃晚餐为准。</li><li>市内优先打车／网约车；四人同行分摊方便。</li><li>返程日预留车站缓冲，不把最后一餐排得太远。</li></ul></article><article class="card"><h3>酒店筛选条件</h3><ul><li>优先：市中心、中山路／彭城广场／回龙窝附近。</li><li>四人可选两间双床房；步行可到夜宵更重要。</li><li>预算参考：两晚? 本行程仅一晚，控制在 ¥110–150/人。</li></ul></article></div></section>
+      <section id="money"><h2>人均 ¥300 怎么花</h2><div class="budget"><div>市中心住宿（1 晚）</div><div class="amount">¥110–150</div><div>三餐 + 夜宵／小吃</div><div class="amount">¥110–130</div><div>市内交通</div><div class="amount">¥20–30</div><div>景点／机动余量</div><div class="amount">¥20–40</div></div><p class="sub">火车往返票不计入以上预算；回龙窝、云龙湖散步无需额外门票，正餐四人拼菜会比各自点餐更好控制。</p></section>
+      <section id="check"><h2>出发前，四个人一起确认</h2><div class="card"><ul><li>确定日期、往返火车班次与集合地点。</li><li>订下市中心酒店：两间双床房或等价方案。</li><li>预约徐州博物馆；再核实当日开馆时间和入馆要求。</li><li>从候选中锁定地锅鸡、把子肉和午餐店；核查营业时间、地址、排号规则。</li><li>建一个四人群公告，把本页最终版截图／链接置顶。</li></ul></div></section>
+    </main>
+    <footer>这是一份给大学同学的周末小册子。先把时间留给彼此，再去把徐州吃明白。封面背景：云龙湖（图片来源 <a href="https://touch.travel.qunar.com/comment/6844193" target="_blank" rel="noreferrer">去哪儿旅行</a>）。</footer>
+  </article>
+</body>
+</html>
